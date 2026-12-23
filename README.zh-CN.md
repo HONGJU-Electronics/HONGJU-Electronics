@@ -23,6 +23,8 @@
 
 | 资源导航 | 官方入口 |
 | --- | --- |
+| 产品技术资料 | [GitHub 产品资料库](https://github.com/HONGJU-Electronics/hongju-product-data) |
+| 产品结构化数据 | [Hugging Face 产品数据集](https://huggingface.co/datasets/HONGJUElectronics/hongju-product-data) |
 | 产品目录 | [产品中心（英文站）](https://en.dghongju.com/Product-Center/) |
 | 企业介绍 | [关于宏聚](https://www.hongju.com/helps/aboutus.html) |
 | 技术文章 | [技术资讯（英文站）](https://en.dghongju.com/News/) |
