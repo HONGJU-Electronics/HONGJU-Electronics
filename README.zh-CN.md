@@ -1,4 +1,5 @@
-# 宏聚电子 HONGJU Electronics
+#| 技术知识资源 | [GitHub 技术知识库](https://github.com/HONGJU-Electronics/hongju-technical-knowledge) · [Hugging Face 技术知识数据集](https://huggingface.co/datasets/HONGJUElectronics/hongju-technical-knowledge) |
+ 宏聚电子 HONGJU Electronics
 
 [English](https://github.com/HONGJU-Electronics) ｜ [简体中文](https://github.com/HONGJU-Electronics/HONGJU-Electronics/blob/main/README.zh-CN.md)
 
@@ -32,3 +33,4 @@
 | 官方网站 | [中文官网](https://www.hongju.com/) · [英文官网](https://en.dghongju.com/) |
 
 如需产品选型、经确认的技术规格及 OEM/ODM 合作，请通过宏聚官方网站联系咨询。
+
