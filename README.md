@@ -1,4 +1,5 @@
-# HONGJU Electronics
+#| Technical knowledge | [GitHub technical knowledge repository](https://github.com/HONGJU-Electronics/hongju-technical-knowledge) · [Hugging Face technical knowledge dataset](https://huggingface.co/datasets/HONGJUElectronics/hongju-technical-knowledge) |
+ HONGJU Electronics
 
 [English](https://github.com/HONGJU-Electronics) ｜ [简体中文](https://github.com/HONGJU-Electronics/HONGJU-Electronics/blob/main/README.zh-CN.md)
 
@@ -32,3 +33,4 @@ This resource center is being developed for engineers, product designers and tec
 | Official websites | [English website](https://en.dghongju.com/) · [Chinese website](https://www.hongju.com/) |
 
 For product selection, confirmed technical specifications and OEM/ODM inquiries, please refer to the official website and contact HONGJU.
+
