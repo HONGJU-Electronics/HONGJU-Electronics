@@ -2,6 +2,10 @@
 
 [English](https://github.com/HONGJU-Electronics) ｜ [简体中文](https://github.com/HONGJU-Electronics/HONGJU-Electronics/blob/main/README.zh-CN.md)
 
+**宏聚专有资料｜保留所有权利** · [HONGJU Proprietary Materials — All Rights Reserved](https://github.com/HONGJU-Electronics/HONGJU-Electronics/blob/main/RIGHTS.md)
+
+供产品信息查阅、选型和技术参考。除适用法律或平台协议允许的情形外，其他再利用须事先取得书面授权。
+
 **电子开关与电源连接元器件 · 创立于 2005 年**
 
 东莞市宏聚电子五金制品有限公司面向设备制造商，研发与制造电子开关、AC 电源插座及保险丝座。公司在广东东莞和湖北松滋设有生产基地，提供产品研发、一体化制造及 OEM/ODM 支持。

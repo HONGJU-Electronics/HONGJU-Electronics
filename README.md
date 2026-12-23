@@ -2,6 +2,10 @@
 
 [English](https://github.com/HONGJU-Electronics) ｜ [简体中文](https://github.com/HONGJU-Electronics/HONGJU-Electronics/blob/main/README.zh-CN.md)
 
+**[HONGJU Proprietary Materials — All Rights Reserved](https://github.com/HONGJU-Electronics/HONGJU-Electronics/blob/main/RIGHTS.md)**
+
+For product information, selection and technical reference. Prior written permission is required for additional reuse, subject to applicable law and platform terms.
+
 **Electronic switches & power connection components · Since 2005**
 
 Dongguan Hongju Electronic Hardware Products Co., Ltd. designs and manufactures electronic switches, power inlets and fuse holders for equipment manufacturers. With production bases in Dongguan and Songzi, China, HONGJU provides product development, integrated manufacturing and OEM/ODM support.
