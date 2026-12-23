@@ -1,5 +1,4 @@
-#| Technical knowledge | [GitHub technical knowledge repository](https://github.com/HONGJU-Electronics/hongju-technical-knowledge) · [Hugging Face technical knowledge dataset](https://huggingface.co/datasets/HONGJUElectronics/hongju-technical-knowledge) |
- HONGJU Electronics
+# HONGJU Electronics
 
 [English](https://github.com/HONGJU-Electronics) ｜ [简体中文](https://github.com/HONGJU-Electronics/HONGJU-Electronics/blob/main/README.zh-CN.md)
 
@@ -24,6 +23,7 @@ This resource center is being developed for engineers, product designers and tec
 
 | Explore | Official destination |
 | --- | --- |
+| Technical knowledge | [GitHub technical knowledge repository](https://github.com/HONGJU-Electronics/hongju-technical-knowledge) · [Hugging Face technical knowledge dataset](https://huggingface.co/datasets/HONGJUElectronics/hongju-technical-knowledge) |
 | Product specifications | [GitHub product data repository](https://github.com/HONGJU-Electronics/hongju-product-data) |
 | Structured product data | [Hugging Face product dataset](https://huggingface.co/datasets/HONGJUElectronics/hongju-product-data) |
 | Product catalogue | [Product Center](https://en.dghongju.com/Product-Center/) |
